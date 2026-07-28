@@ -6,7 +6,7 @@ API REST que provee persistencia y lógica de negocio para la aplicación **Task
 
 | Recurso | URL |
 |---------|-----|
-| API en Railway | https://taskflow-backend-production-bda5.up.railway.app |
+| API en Railway | https://taskflow-backend-production-bda5.up.railway.app/tasks |
 | Repositorio | https://github.com/Samuelarboleda031/taskflow-backend |
 
 ## 📋 Endpoints
